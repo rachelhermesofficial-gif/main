@@ -47,12 +47,16 @@
           "contains": "Instant Download 10Gbps"
         },
         {
-          "type": "id",
-          "value": "captcha-wall"
+          "type": "anchor_text",
+          "contains": "Select a mirror below to download"
+        },
+        {
+          "type": "anchor_text",
+          "contains": "Please verify you are human to access download links."
         },
         {
           "type": "id",
-          "value": "download-buttons"
+          "value": "cf-chl-widget-suh5o"
         }
       ]
     }
