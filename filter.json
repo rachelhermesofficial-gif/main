@@ -47,24 +47,12 @@
           "contains": "Instant Download 10Gbps"
         },
         {
-          "type": "css_selector",
-          "value": "#download-buttons > div:nth-child(1) > button"
+          "type": "id",
+          "value": "captcha-wall"
         },
         {
-          "type": "css_selector",
-          "value": "#download-buttons > div:nth-child(2) > button.btn-dl.btn-vk.js-secure-mirror"
-        },
-        {
-          "type": "css_selector",
-          "value": "#download-buttons > div:nth-child(2) > button.btn-dl.btn-bz.js-secure-mirror"
-        },
-        {
-          "type": "css_selector",
-          "value": "#download-buttons > div:nth-child(2) > button.btn-dl.btn-uphub.js-secure-mirror"
-        },
-        {
-          "type": "css_selector",
-          "value": "#captcha-wall > div > div > div"
+          "type": "id",
+          "value": "download-buttons"
         }
       ]
     }
