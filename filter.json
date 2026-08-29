@@ -39,13 +39,9 @@
         }
       ]
     },
-    "new16.drivehub.cfd": {
+    "drivehub.cfd": {
       "mode": "allow_only",
       "allowed": [
-        {
-          "type": "anchor_text",
-          "contains": "Instant Download 10Gbps"
-        },
         {
           "type": "css_selector",
           "value": "#captcha-wall"
@@ -56,7 +52,11 @@
         },
         {
           "type": "css_selector",
-          "value": "iframe[id^=\\\"cf-chl-widget-\\\"]"
+          "value": "iframe[id^=\"cf-chl-widget-\"]"
+        },
+        {
+          "type": "css_selector",
+          "value": "button[data-target=\"gofile\"]"
         }
       ]
     }
