@@ -32,12 +32,7 @@
         {
           "type": "anchor_text",
           "contains": "Download [Buzz Server]"
-        }
-      ]
-    },
-    "gamerxyt.com": {
-      "mode": "allow_only",
-      "allowed": [
+        },
         {
           "type": "id",
           "value": "downloadBtn"
