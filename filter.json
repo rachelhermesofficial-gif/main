@@ -47,16 +47,16 @@
           "contains": "Instant Download 10Gbps"
         },
         {
-          "type": "anchor_text",
-          "contains": "Select a mirror below to download"
+          "type": "css_selector",
+          "value": "#captcha-wall"
         },
         {
-          "type": "anchor_text",
-          "contains": "Please verify you are human to access download links."
+          "type": "css_selector",
+          "value": ".cf-turnstile"
         },
         {
-          "type": "id",
-          "value": "cf-chl-widget-suh5o"
+          "type": "css_selector",
+          "value": "iframe[id^=\\\"cf-chl-widget-\\\"]"
         }
       ]
     }
