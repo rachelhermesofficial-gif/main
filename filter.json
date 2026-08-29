@@ -1,68 +1,68 @@
 {
-"version": 1,
-"domains": {
-"hubcloud.cx": {
-"mode": "allow_only",
-"allowed": [
-{
-"type": "id",
-"value": "download"
-}
-]
-},
-"gamerxyt.com": {
-"mode": "allow_only",
-"allowed": [
-{
-"type": "id",
-"value": "s3"
-},
-{
-"type": "id",
-"value": "fsl"
-},
-{
-"type": "anchor_text",
-"contains": "Download [Server : 10Gbps]"
-},
-{
-"type": "id",
-"value": "pxl-1"
-},
-{
-"type": "anchor_text",
-"contains": "Download [Buzz Server]"
-},
-{
-"type": "id",
-"value": "downloadBtn"
-}
-]
-},
-"new16.drivehub.cfd": {
-"mode": "allow_only",
-"allowed": [
-{
-"type": "anchor_text",
-"contains": "Instant Download 10Gbps"
-},
-{
-"type": "css_selector",
-"value": "button.js-secure-mirror[data-target="r2"]"
-},
-{
-"type": "css_selector",
-"value": "button.js-secure-mirror[data-target="uploadhub"]"
-},
-{
-"type": "css_selector",
-"value": "button.js-secure-mirror[data-target="bzzhr"]"
-},
-{
-"type": "css_selector",
-"value": "button.js-secure-mirror[data-target="gofile"]"
-}
-]
-}
-}
+  "version": 1,
+  "domains": {
+    "hubcloud.cx": {
+      "mode": "allow_only",
+      "allowed": [
+        {
+          "type": "id",
+          "value": "download"
+        }
+      ]
+    },
+    "gamerxyt.com": {
+      "mode": "allow_only",
+      "allowed": [
+        {
+          "type": "id",
+          "value": "s3"
+        },
+        {
+          "type": "id",
+          "value": "fsl"
+        },
+        {
+          "type": "anchor_text",
+          "contains": "Download [Server : 10Gbps]"
+        },
+        {
+          "type": "id",
+          "value": "pxl-1"
+        },
+        {
+          "type": "anchor_text",
+          "contains": "Download [Buzz Server]"
+        },
+        {
+          "type": "id",
+          "value": "downloadBtn"
+        }
+      ]
+    },
+    "new16.drivehub.cfd": {
+      "mode": "allow_only",
+      "allowed": [
+        {
+          "type": "anchor_text",
+          "contains": "Instant Download 10Gbps"
+        },
+        {
+          "type": "css_selector",
+          "value": "button.js-secure-mirror[data-target=\\\"r2\\\"]"
+        },
+        {
+          "type": "css_selector",
+          "value": "button.js-secure-mirror[data-target=\\\"uploadhub\\\"]"
+        },
+        {
+          "type": "css_selector",
+          "value": "button.js-secure-mirror[data-target=\\\"bzzhr\\\"]"
+        },
+        {
+          "type": "css_selector",
+          "value": "button.js-secure-mirror[data-target=\\\"gofile\\\"]"
+        }
+      ]
+    }
+  }
 }
