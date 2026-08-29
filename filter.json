@@ -61,6 +61,10 @@
         {
           "type": "css_selector",
           "value": "button.js-secure-mirror[data-target=\\\"gofile\\\"]"
+        },
+        {
+          "type": "css_selector",
+          "value": "iframe[src*=\\\"challenges.cloudflare.com\\\"]"
         }
       ]
     }
