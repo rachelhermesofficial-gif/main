@@ -48,23 +48,23 @@
         },
         {
           "type": "css_selector",
-          "value": "button.js-secure-mirror[data-target=\\\"r2\\\"]"
+          "value": "#download-buttons > div:nth-child(1) > button"
         },
         {
           "type": "css_selector",
-          "value": "button.js-secure-mirror[data-target=\\\"uploadhub\\\"]"
+          "value": "#download-buttons > div:nth-child(2) > button.btn-dl.btn-vk.js-secure-mirror"
         },
         {
           "type": "css_selector",
-          "value": "button.js-secure-mirror[data-target=\\\"bzzhr\\\"]"
+          "value": "#download-buttons > div:nth-child(2) > button.btn-dl.btn-bz.js-secure-mirror"
         },
         {
           "type": "css_selector",
-          "value": "button.js-secure-mirror[data-target=\\\"gofile\\\"]"
+          "value": "#download-buttons > div:nth-child(2) > button.btn-dl.btn-uphub.js-secure-mirror"
         },
         {
           "type": "css_selector",
-          "value": "iframe[src*=\\\"challenges.cloudflare.com\\\"]"
+          "value": "#captcha-wall > div > div > div"
         }
       ]
     }
